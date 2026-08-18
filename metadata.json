@@ -1,0 +1,6 @@
+{
+  "name": "Furniro - Modern Furniture E-Commerce",
+  "description": "A modern, premium furniture e-commerce website with comprehensive catalog, interactive filters, cart & wishlist persistence, product quick view, order tracking, authentication flows, and editorial collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
